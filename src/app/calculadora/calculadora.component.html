@@ -1,6 +1,6 @@
 <div class="container">
     <div class="form-box">
-        <form #frm="ngForm">
+        <form #frm="ngForm" (ngSubmit)="calcularResultado()">
             <h2>
                 Calculadora
             </h2>
@@ -11,7 +11,7 @@
             <label for="numero-2">Numero 2</label>
             <input type="number" name="numero2" id="numero2" [(ngModel)]="numero2">
 
-            <button type="button" (click)="calcularResultado()">Somar</button>
+            <button type="submit">Somar</button>
 
             <div class="result-display">
                 <p>Resultado: <span id="result">{{resultado}}</span></p>
